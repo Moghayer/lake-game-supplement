@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software."
+title: "Code for: When the lake changes the game: farmer behaviour, environmental concern and regime shifts in a shallow lake"
+type: software
+authors:
+  - family-names: Moghayer
+    given-names: Saeed
+    affiliation: "Wageningen Social and Economic Research, Wageningen University & Research"
+license: MIT
+repository-code: "https://github.com/Moghayer/lake-game-supplement"
+version: "1.0"
+date-released: "2026-12-07"
+keywords:
+  - shallow lake
+  - stock-dependent game
+  - regime shifts
+  - MATLAB
+  - Octave

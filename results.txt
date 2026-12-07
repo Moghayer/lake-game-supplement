@@ -1,0 +1,68 @@
+Supplementary code: When the lake changes the game (Moghayer)
+
+=== Section 2.1: steady states of the lake (b = 0.60) ===
+q = 2: upper fold a = 0.102 at s = 0.41; lower fold a = 0.090 at s = 0.79
+q = 4: upper fold a = 0.247 at s = 0.57; lower fold a = 0.039 at s = 1.29
+                                                                               
+q = 2: hysteresis if b < 0.650; irreversible if b < 0.500
+q = 4: hysteresis if b < 1.065; irreversible if b < 0.570
+(for q = 2: 3*sqrt(3)/8 = 0.6495)
+
+=== Section 3 and Table 2 (aL = 0.1, aH = 0.8, b = 0.6, q = 2) ===
+c = 0.3: Rn + Pn = 0.859; deadlock->PD at g = 1.58; chicken at g = 3.70; harmony at g = 4.40
+c = 0.8: Rn + Pn = 0.623; deadlock->PD at g = 0.03; chicken at g = 0.61; harmony at g = 1.31
+
+c = 0.3: stock in seasons 1-10: 1.65 2.99 3.70 4.01 4.15 4.20 4.23 4.24 4.24 4.24 
+        profiles seasons 1-24: HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH HH
+        stock after 30 seasons: 4.246
+
+c = 0.8: stock in seasons 1-10: 1.65 1.59 1.55 1.53 1.51 2.20 1.91 1.75 1.65 1.59 
+        profiles seasons 1-24: HH LL LL LL LL LH LL LL LL LL LL LL LL LH LL LL LL LL LL LL LL LH LL LL
+        stock after 30 seasons: 2.201
+
+c = 0.3: steady state s = 4.25 (g = 2.65)
+  payoff with both high: -5.63; with both low for one season: -4.73
+c = 0.8: permanent cooperation would give s = 1.48; game there: chicken
+  chicken seasons: 6 14 22 30  (period 8)
+  stock range on the cycle (seasons 6-30): 1.51 to 2.20
+  permanent cooperation is an equilibrium path for c >= 0.814
+  check, c = 0.815: profiles in the last 20 seasons: LL
+  critical load 2*aL = 0.2 vs upper fold of the lake 0.102
+                                                                               
+                                                                               
+                                                                               
+                                                                               
+
+=== Section 4: continuous application rate ===
+q = 2: cusp at b = 0.550, cbar = 0.040
+q = 4: cusp at b = 0.757, cbar = 0.257
+q = 2, b = 0.6: region II exists: 0
+q = 4, b = 0.6: region I cbar < 0.050; region II 0.050 < cbar < 0.159; region III cbar > 0.159
+  cooperative bistable band: 0.101 < cbar < 0.317
+  hysteresis in c: shift at c = 6.3, return only at c = 19.9
+  ratio lo/hi = 0.318
+cbar = 0.10: steady states s = 0.44 1.00 1.51 
+  stable: 1 0 1 
+  application rate per farmer: 0.114 0.050 0.033 
+  payoff per season: -4.10 -13.00 -26.09 
+                                                                               
+                                                                               
+                                                                               
+                                                                               
+
+=== Section 3.4: aL = 0.04, aH = 0.8, b = 0.6, q = 2 ===
+cooperation steady state s = 0.19 (clear branch)
+permanent cooperation is an equilibrium path for c >= 3.44
+  from c = 0.01: long-run games deadlock
+  from c = 0.283: long-run games prisoners dilemma
+  from c = 0.510: long-run games chicken + prisoners dilemma
+  from c = 0.603: long-run games chicken
+  from c = 0.786: long-run games chicken + harmony
+  from c = 3.437: long-run games harmony
+c = 3.0: seasons between defections 52 52 52 51 52 ; stock between 0.28 and 1.04;
+        share of seasons with s < 0.41: 0.13
+
+=== Result 4: n farmers, b = 0.6, q = 4 ===
+n =  2: non-cooperative band 0.0504 < cbar < 0.1586; cooperative band 0.101 < cbar < 0.317
+n =  5: non-cooperative band 0.0202 < cbar < 0.0634; cooperative band 0.101 < cbar < 0.317
+n = 10: non-cooperative band 0.0101 < cbar < 0.0317; cooperative band 0.101 < cbar < 0.317
