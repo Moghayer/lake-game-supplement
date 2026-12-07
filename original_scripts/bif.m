@@ -1,8 +1,4 @@
 %BIF  Normalised stage game (P, R) as the stock x varies.
-% Revised 2026: names R and P aligned with dyn_nash*.m (R = both low,
-% P = both high). The original had them swapped, together with swapped plot
-% axes, so the original figure was correct. r scales recycling (paper: r = 1).
-% Original version: S. Moghayer, 2013.
 function bif(a_low,a_high,b,c,q,r,plt)
 
 close all
