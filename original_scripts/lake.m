@@ -1,6 +1,4 @@
-% LAKE  Steady states of the lake for q = 2: load a = b*x - x^2/(1+x^2).
-% Original version: S. Moghayer, 2010. Figure 1 of the paper is made by
-% fig1_lake_response.m, which generalises this script to any q.
+% LAKE  Steady states of the lake for q = 2.
 function lake(b,en1,en2)
 x = linspace(0,en2,10000);
 a = b.*x - x.^2./(1 + x.^2);
