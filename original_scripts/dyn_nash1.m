@@ -15,7 +15,6 @@
 % r scales the recycling term; the paper uses r = 1.
 % Revised 2026: plt = 4 now draws the TOTAL loads 2*a_low, a_low + a_high
 % and 2*a_high that reach the lake (the original drew a_low and a_high).
-% Original version: S. Moghayer, 2013.
 %***********************************************************************
 
 function dyn_nash1(a_low,a_high,x_0,b,c,q,r,sw,n,plt)
