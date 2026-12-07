@@ -19,7 +19,6 @@
 
 % Note 2026: r scales the recycling term; the paper uses r = 1.
 % case 8 plots plot(R,P) with labels P and R; use plot(P,R) to match them.
-% Original version: S. Moghayer, 2013.
 
 function dyn_nash2(a_low,a_high,x_0,b,c,q,r,sw,n,plt)
 % sw ( 1:payoff dominant | 2:conservative ) in the case of a coordination game
